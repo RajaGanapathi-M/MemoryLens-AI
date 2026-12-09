@@ -1,0 +1,60 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+memorylens.db
+media/
+exports/
+node_modules/
+frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# React
+node_modules/
+dist/
+build/
+
+# Private media and generated exports
+media/
+uploads/
+exports/
+thumbnails/
+*.mp4
+*.mp3
+*.wav
+*.zip
+
+# Database
+postgres_data/
+pgdata/
+*.db
+*.sqlite3
+*.sql
+*.dump
+
+# Development files
+backup_*/
+*.log
+.vscode/
+.DS_Store
+
+# AI model weights
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
